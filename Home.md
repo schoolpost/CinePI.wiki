@@ -1,6 +1,3 @@
-Welcome to the CinePI wiki!
+Welcome to the CinePI V2 Camera Wiki!
 
-CinePI is a collection of software to transform your Raspberry Pi into a full fledged cinema camera!
-
-Core of CinePi is based from: https://github.com/6by9/yavta
-
+Detailed build guide coming soon...
