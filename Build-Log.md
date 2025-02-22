@@ -46,11 +46,8 @@ The Hyperpixel 4.0" Square is considered a "firm" requirement, if you chose anot
 | 12mm Blue LED Button                   | 1        | https://www.aliexpress.com/item/33014419878.html                                           |         |
 | 12mm Red LED Button                    | 1        | https://www.aliexpress.com/item/33014419878.html                                           |         |
 | 7-pin LEMO Female                      | 1        | https://www.aliexpress.com/item/1005004949203075.html                                      |         |
-|                                        |          |                                                                                            |         |
-| NCR18650B                              | 4        | https://www.18650batterystore.com/en-ca/products/panasonic-ncr18650b                       |         |
-| Micro JST connector/cable              |          | https://www.aliexpress.com/item/32704408939.html                                           |         |
-| PVC Shrink                             |          |                                                                                            |         |
-| 4S BMS                                 | 1        | https://www.aliexpress.com/item/1005005389852465.html                                      |         |
+|                                        |          |                                                                                            |         |      |
+| Micro JST connector/cable              |          | https://www.aliexpress.com/item/32704408939.html                                           |         |      |
 |                                        |          |                                                                                            |         |
 |                                        |          |                                                                                            |         |
 |                                        |          |                                                                                            |         |
@@ -108,7 +105,7 @@ Many of the parts used in the CinePI V2 build require further modifications / ad
 #### Battery
 ![cinepi_guide_0009](https://user-images.githubusercontent.com/25234407/233951470-d892d77a-d4f4-43e7-b45a-eb8f69f9ff27.jpg)
 
-1. Tab weld the 4x 18650 Batteries into a 4-series connection, solder wires at positive and negative ends ( including inbetween for balance monitoring. ) and connect to the BMS. Use PVC shrink wrap, kapton tape and fish paper for insulation.  
+1. Battery is shown here for educational purposes only. Instructions for how to build will not be provided as it can be dangerous.
 
 #### Body ( body_003.stl )
 ![cinepi_guide_0022](https://user-images.githubusercontent.com/25234407/233951526-655265fc-edc1-44c4-80f9-0efa6cf17221.jpg)
